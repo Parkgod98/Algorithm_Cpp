@@ -2,10 +2,6 @@
 
 [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/131115) 
 
-### 성능 요약
-
-메모리: undefined, 시간: 
-
 ### 구분
 
 코딩테스트 연습 > SUM， MAX， MIN
@@ -16,7 +12,7 @@
 
 ### 제출 일자
 
-2026년 10월 02일 11:18:51
+2026년 11월 30일 09:07:54
 
 ### 문제 설명
 
