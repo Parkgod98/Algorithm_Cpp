@@ -17,7 +17,6 @@ int solution(vector<int> A, vector<int> B) {
         
         if(j == B.size())
             break;
-        
         ++j;
         ++cnt;
     }
