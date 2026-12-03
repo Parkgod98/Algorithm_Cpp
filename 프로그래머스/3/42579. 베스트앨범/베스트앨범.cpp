@@ -18,7 +18,6 @@ struct cmp{
     };
 };
 
-
 using namespace std;
 
 vector<int> solution(vector<string> genres, vector<int> plays) {
