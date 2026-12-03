@@ -15,7 +15,6 @@ int find_parent(int n){
         return parent[n] = find_parent(parent[n]);
     return n;
 }
-
 bool union_parent(int a, int b){
     int pa = find_parent(a);
     int pb = find_parent(b);
