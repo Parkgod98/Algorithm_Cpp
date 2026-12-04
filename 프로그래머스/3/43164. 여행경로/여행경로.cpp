@@ -19,7 +19,6 @@ void DFS(string cur){
     ans.push_back(cur);
 }
 
-
 vector<string> solution(vector<vector<string>> tickets) {
     graph.clear();
     ans.clear();
