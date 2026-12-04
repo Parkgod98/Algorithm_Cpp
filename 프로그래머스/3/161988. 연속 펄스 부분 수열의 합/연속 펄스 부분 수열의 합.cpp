@@ -17,6 +17,5 @@ long long solution(vector<int> sequence) {
         mn = min(mn,sum);
         sign *= -1;
     }
-    
     return mx - mn;
 }
