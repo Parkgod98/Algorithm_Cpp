@@ -56,8 +56,6 @@ int solution(vector<vector<int>> jobs) {
         auto it = pq.top();
         pq.pop();
         
-        // cout << it.id << " " << cur_time << "\n";
-        
         if(cur_time < it.request_time)
             cur_time = it.request_time;
         cur_time += it.cost;
