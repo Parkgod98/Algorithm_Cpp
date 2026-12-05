@@ -39,6 +39,5 @@ vector<int> solution(vector<string> operations){
     ans[0] = *it;
     ans[1] = *ms.begin();
                    
-                
     return ans;
 }
