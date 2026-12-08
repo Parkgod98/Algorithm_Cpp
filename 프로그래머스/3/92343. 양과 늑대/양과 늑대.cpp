@@ -40,8 +40,6 @@ void DFS(int mask, int sheep, int wolf){
     }
     
 }
-
-
 int solution(vector<int> info, vector<vector<int>> edges) {
 
     int n = info.size();
