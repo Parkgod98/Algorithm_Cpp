@@ -10,7 +10,6 @@ long long GetGCD(long long a, long long b){
     }
     return b;
 }
-
 long long solution(int w,int h) {
     long long total = (long long)w * h;
     
