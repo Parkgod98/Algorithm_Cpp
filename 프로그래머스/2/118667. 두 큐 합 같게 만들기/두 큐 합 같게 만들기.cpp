@@ -3,17 +3,6 @@
 #include <queue>
 using namespace std;
 
-
-/*
-
-
-14  16
-3 2 7 2  // 4 6 5 1
-
-11            19
-2 7 2 // 4 6 5 1 3 
-*/
-
 int solution(vector<int> queue1, vector<int> queue2) {
     int ans = 0;
     long long sum1,sum2;
