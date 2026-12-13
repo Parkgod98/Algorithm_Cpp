@@ -31,6 +31,5 @@ int solution(int storey) {
         }
         storey /= 10;
     }
-    
     return cnt;
 }
