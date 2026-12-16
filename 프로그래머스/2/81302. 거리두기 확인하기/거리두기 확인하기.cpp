@@ -10,7 +10,6 @@ int dx[4] = {0,1,0,-1};
 struct Point{
     int y,x;
 };
-
 vector<int> solution(vector<vector<string>> places) {
     vector<int> ans;
     for (vector<string> &v : places){
