@@ -32,9 +32,7 @@ int solution(vector<int> arrayA, vector<int> arrayB) {
             b = false;
         }
     }
-    cout << gcd << " " << gcd2 << "\n";
-    
-    
+
     if(!a && !b)
         return 0;
     else if(a && !b)
