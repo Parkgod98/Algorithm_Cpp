@@ -59,6 +59,5 @@ string solution(string m, vector<string> musicinfos) {
             }
         }
     }
-
     return ans;
 }
