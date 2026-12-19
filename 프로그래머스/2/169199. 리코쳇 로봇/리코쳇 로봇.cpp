@@ -71,6 +71,5 @@ int solution(vector<string> board) {
             q.push({ny,nx});
         }
     }
-    
     return -1;
 }
