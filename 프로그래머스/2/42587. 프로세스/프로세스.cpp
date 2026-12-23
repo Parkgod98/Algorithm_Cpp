@@ -11,7 +11,6 @@ int solution(vector<int> priorities, int location) {
         q.push(n);
         remain[n]++;        
     }
-    
     int cnt = 0;
     
     while(!q.empty()){
