@@ -13,7 +13,6 @@ int solution(string name) {
             ans += min(c-'A',26-(c-'A'));
         }
     }
-    
     int sz = name.size();
     int move = sz-1;
     
