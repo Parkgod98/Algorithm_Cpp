@@ -16,7 +16,6 @@ long long GetDiv(long long n){
             ans = i;
         }
     }
-    
     return ans;
 }
 vector<int> solution(long long begin, long long end) {
