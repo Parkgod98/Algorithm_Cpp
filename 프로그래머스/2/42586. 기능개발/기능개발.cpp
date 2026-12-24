@@ -8,7 +8,6 @@ vector<int> solution(vector<int> progresses, vector<int> speeds) {
     int sz = speeds.size();
     vector<int> complete_day(sz,0);
     
-    
     vector<int> ans;
     for (int i = 0; i < sz; ++i){
         int remain = 100 - progresses[i];
