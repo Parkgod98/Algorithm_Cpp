@@ -24,7 +24,6 @@ int solution(vector<string> want, vector<int> number, vector<string> discount) {
         }
         if(f)
             ++ans;
-        
         if(i == dsz - 10)
             break;
         
