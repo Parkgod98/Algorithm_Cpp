@@ -14,6 +14,5 @@ int solution(int n)
             ++ans;
         }
     }
-
     return ans;
 }
