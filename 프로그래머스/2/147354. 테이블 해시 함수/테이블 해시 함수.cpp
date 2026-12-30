@@ -22,7 +22,6 @@ int solution(vector<vector<int>> data, int col, int row_begin, int row_end) {
         }
         v.push_back(sum);
     }
-    
     int start = v[0];
     for (int i = 1; i < v.size(); ++i)
         start ^= v[i];
