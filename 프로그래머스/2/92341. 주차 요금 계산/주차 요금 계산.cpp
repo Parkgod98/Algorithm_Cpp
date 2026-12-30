@@ -41,7 +41,6 @@ vector<int> solution(vector<int> fees, vector<string> records) {
     }
     
     vector<int> ans;
-    
     for (int i = 0; i <= 9999; ++i){
         if(time[i] > 0){
             if(time[i] <= basic_time)
