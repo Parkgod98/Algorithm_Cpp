@@ -14,6 +14,7 @@ void hanoi(int n, int from, int inter, int to, vector<vector<int>> &ans){
     }
 }
 
+
 vector<vector<int>> solution(int n) {
     vector<vector<int>> ans;
     
