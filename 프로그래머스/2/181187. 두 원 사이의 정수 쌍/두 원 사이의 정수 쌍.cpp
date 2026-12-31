@@ -23,6 +23,7 @@ long long solution(int r1, int r2) {
         cnt += (mx_y - mn_y)+1;
     }
     
+    
     cnt*=4;
     return cnt;
 }
